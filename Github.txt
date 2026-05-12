@@ -1,0 +1,6 @@
+Installed → Installation complete ho gaya.
+Partial → Kaam partially complete hua hai, pura nahi hua.
+Pending → Kaam abhi baki hai / wait mein hai.
+Close → Ticket ya task officially band kar diya gaya.
+No Screen → Screen/display available nahi hai ya screen issue ki wajah se kaam nahi ho paya.
+Trent Intervention → Trent Limited team/client ki taraf se intervention ya approval/action required hai
